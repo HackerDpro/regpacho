@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.container-custom {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.button-primary {
+  @apply bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg transition duration-200;
+}
+
+.button-secondary {
+  @apply bg-gray-200 hover:bg-gray-300 text-gray-800 font-semibold py-3 px-6 rounded-lg transition duration-200;
+}
+
+.heading-1 {
+  @apply text-4xl sm:text-5xl font-bold font-display text-gray-900;
+}
+
+.heading-2 {
+  @apply text-3xl sm:text-4xl font-bold font-display text-gray-900;
+}
+
+.heading-3 {
+  @apply text-2xl sm:text-3xl font-bold font-display text-gray-900;
+}
+
+.section-spacing {
+  @apply py-16 sm:py-20 lg:py-24;
+}
